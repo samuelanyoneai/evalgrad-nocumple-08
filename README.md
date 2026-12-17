@@ -1,0 +1,11 @@
+# evalgrad-nocumple-08
+
+API REST para gestion de inventario de productos, desarrollada en Java como
+proyecto final.
+
+## Como correr
+
+```
+javac *.java
+java Main
+```
